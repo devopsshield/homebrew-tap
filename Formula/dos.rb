@@ -2,28 +2,28 @@
 class Dos < Formula
   desc "DevOps Shield compliance assessment and policy management CLI"
   homepage "https://www.devopsshield.com"
-  version "6.0.268"
+  version "6.0.334"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/devopsshield/devops-shield/releases/download/v6.0.268/dos-6.0.268-osx-arm64.tar.gz"
-      sha256 "843b39aea086417976d0b33147ffac879e82fc77dfd46d7e7fdaffb257b84406"
+      url "https://github.com/devopsshield/devops-shield/releases/download/v6.0.334/dos-6.0.334-osx-arm64.tar.gz"
+      sha256 "d389a5435207935109a32c125b651506236d2e8260c29b5a6b30536e759ab4bb"
     end
     on_intel do
-      url "https://github.com/devopsshield/devops-shield/releases/download/v6.0.268/dos-6.0.268-osx-x64.tar.gz"
-      sha256 "5118834285d3af2e0cb38352496afb47b4a8ea5ff03c5987e9d79febbd74517d"
+      url "https://github.com/devopsshield/devops-shield/releases/download/v6.0.334/dos-6.0.334-osx-x64.tar.gz"
+      sha256 "70ae0f817572dc1f756bf20287a1b0a1ef7c5455643dad7bd501a46d22f8e8d8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/devopsshield/devops-shield/releases/download/v6.0.268/dos-6.0.268-linux-arm64.tar.gz"
-      sha256 "be4189016d3fc84c5781e435507b3fe1be2c1040fb86c6e342acf8e4e651930d"
+      url "https://github.com/devopsshield/devops-shield/releases/download/v6.0.334/dos-6.0.334-linux-arm64.tar.gz"
+      sha256 "98d5711ddf29adb73a0050561fb35a860e587b59bff1e8f23923cf3e18bfbfaf"
     end
     on_intel do
-      url "https://github.com/devopsshield/devops-shield/releases/download/v6.0.268/dos-6.0.268-linux-x64.tar.gz"
-      sha256 "abebaef72ecc4ae9beba3978b61a5dfe229b381270ecdf99316dfa1f9ab138cc"
+      url "https://github.com/devopsshield/devops-shield/releases/download/v6.0.334/dos-6.0.334-linux-x64.tar.gz"
+      sha256 "d41131cf00f2f25920274852274e4144916286dd62c77ac6c5faa1e876330412"
     end
   end
 
